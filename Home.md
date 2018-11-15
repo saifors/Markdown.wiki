@@ -1,3 +1,7 @@
-Welcome to the Markdown wiki!
-Links: [1](https://github.com/saifors/Markdown/wiki/1) [2](https://github.com/saifors/Markdown/wiki/2)
+![Digimon logo](https://github.com/saifors/Markdown/blob/master/WikiResources/Digimon_Logo.png)
+
+Agumon | Gabumon
+--- | ---
+![Agumon](https://github.com/saifors/Markdown/blob/master/WikiResources/Agumon_as_he_appears_from_Digimon_Cyber_Sleuth.png)| ![Agumon](https://github.com/saifors/Markdown/blob/master/WikiResources/gabumon.png)
+
 
