@@ -2,7 +2,5 @@
 ---|---
 **Level** | Child
 **Attribute** | Data
-**Field** | Metal Empire, 
-|Nature Spirit, 
-|Virus Buster
+**Field** | Metal Empire, --- Nature Spirit, Virus Buster
 **Min Weight** | 15-20 g
